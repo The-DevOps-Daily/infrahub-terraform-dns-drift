@@ -5,9 +5,32 @@ import re
 
 from infrahub_sdk.transforms import InfrahubTransform
 
+LABEL = re.compile(r"^(?!-)[a-z0-9-]{1,63}(?<!-)$")
+CONTROL = re.compile(r"[\x00-\x1f\x7f]")
+
 
 def tf_key(text: str) -> str:
     return re.sub(r"[^a-zA-Z0-9_]", "_", text)
+
+
+def tf_literal(text: str) -> str:
+    # Strings in *.tf.json are templates: "${...}" and "%{...}" would be evaluated by OpenTofu.
+    # "$${" and "%%{" render as a literal "${" and "%{".
+    return text.replace("${", "$${").replace("%{", "%%{")
+
+
+def check_name(name: str, what: str) -> str:
+    """Accept a DNS name made of lowercase labels (a trailing dot is allowed)."""
+    labels = name.rstrip(".").split(".")
+    if len(name.rstrip(".")) > 253 or not all(LABEL.match(l) for l in labels):
+        raise ValueError(f"{what} is not a valid DNS name: {name!r}")
+    return name
+
+
+def check_text(value: str, what: str) -> str:
+    if CONTROL.search(value):
+        raise ValueError(f"{what} contains control characters: {value!r}")
+    return value
 
 
 class ZoneTerraform(InfrahubTransform):
@@ -15,14 +38,14 @@ class ZoneTerraform(InfrahubTransform):
 
     async def transform(self, data):
         zone = data["LabDnsZone"]["edges"][0]["node"]
-        fqdn = zone["name"]["value"].rstrip(".") + "."
+        fqdn = check_name(zone["name"]["value"], "zone").rstrip(".") + "."
         zkey = tf_key(zone["name"]["value"])
         default_ttl = zone["default_ttl"]["value"] or 300
 
         records = {}
         for edge in zone["records"]["edges"]:
             rec = edge["node"]
-            name = rec["name"]["value"]
+            name = check_name(rec["name"]["value"], "record name")
             rtype = rec["type"]["value"]
             if rtype == "A":
                 addr = (rec["address"]["node"] or {}).get("address", {}).get("value")
@@ -30,23 +53,24 @@ class ZoneTerraform(InfrahubTransform):
                     continue
                 values = [str(ipaddress.ip_interface(addr).ip)]
             elif rtype == "CNAME":
-                values = [rec["target"]["value"].rstrip(".") + "."]
+                values = [check_name(rec["target"]["value"], f"CNAME target of {name}").rstrip(".") + "."]
             elif rtype == "TXT":
-                values = ['"%s"' % rec["target"]["value"]]
+                txt = check_text(rec["target"]["value"], f"TXT value of {name}")
+                values = ['"%s"' % txt.replace("\\", "\\\\").replace('"', '\\"')]
             else:
                 continue
             records[tf_key(f"{zkey}__{name}__{rtype}")] = {
                 "zone": "${powerdns_zone.%s.name}" % zkey,
-                "name": f"{name}.{fqdn}",
+                "name": tf_literal(f"{name}.{fqdn}"),
                 "type": rtype,
                 "ttl": rec["ttl"]["value"] or default_ttl,
-                "records": values,
+                "records": [tf_literal(v) for v in values],
             }
 
         return {
             "resource": {
                 "powerdns_zone": {
-                    zkey: {"name": fqdn, "kind": "Native", "nameservers": [f"ns1.{fqdn}"]}
+                    zkey: {"name": tf_literal(fqdn), "kind": "Native", "nameservers": [tf_literal(f"ns1.{fqdn}")]}
                 },
                 # Sorted keys keep the artifact byte-stable, so its checksum only
                 # changes when a record changes.
