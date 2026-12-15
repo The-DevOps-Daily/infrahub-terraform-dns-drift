@@ -41,7 +41,7 @@ class ZoneTerraform(InfrahubTransform):
         zone = data["LabDnsZone"]["edges"][0]["node"]
         fqdn = check_name(zone["name"]["value"], "zone").rstrip(".") + "."
         zkey = tf_key(zone["name"]["value"])
-        default_ttl = zone["default_ttl"]["value"] or 300
+        default_ttl = int(zone["default_ttl"]["value"] or 300)
 
         records = {}
         for edge in zone["records"]["edges"]:
@@ -64,7 +64,7 @@ class ZoneTerraform(InfrahubTransform):
                 "zone": "${powerdns_zone.%s.name}" % zkey,
                 "name": tf_literal(f"{name}.{fqdn}"),
                 "type": rtype,
-                "ttl": rec["ttl"]["value"] or default_ttl,
+                "ttl": int(rec["ttl"]["value"] or default_ttl),
                 "records": [tf_literal(v) for v in values],
             }
 
