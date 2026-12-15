@@ -5,7 +5,7 @@ import re
 
 from infrahub_sdk.transforms import InfrahubTransform
 
-LABEL = re.compile(r"^(?!-)[a-z0-9-]{1,63}(?<!-)$")
+LABEL = re.compile(r"(?!-)[a-z0-9-]{1,63}(?<!-)")  # used with fullmatch()
 CONTROL = re.compile(r"[\x00-\x1f\x7f]")
 
 
@@ -21,8 +21,9 @@ def tf_literal(text: str) -> str:
 
 def check_name(name: str, what: str) -> str:
     """Accept a DNS name made of lowercase labels (a trailing dot is allowed)."""
+    check_text(name, what)
     labels = name.rstrip(".").split(".")
-    if len(name.rstrip(".")) > 253 or not all(LABEL.match(l) for l in labels):
+    if len(name.rstrip(".")) > 253 or not all(LABEL.fullmatch(l) for l in labels):
         raise ValueError(f"{what} is not a valid DNS name: {name!r}")
     return name
 
