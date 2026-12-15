@@ -1,4 +1,4 @@
-# Console output of scripts/01_load.py on the lab host, 2026-12-15 (copied from the terminal; the script prints, it does not write a file).
+# Excerpt of the console output of scripts/01_load.py on the lab host, 2026-12-15 (copied from the terminal; the script prints, it does not write a file).
 schema '/root/lab/schemas/lab.yml' loaded successfully
  1 schema processed in 23.880 seconds.
  Schema updated on all workers.
