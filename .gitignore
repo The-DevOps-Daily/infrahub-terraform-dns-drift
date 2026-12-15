@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+infra/.env
+infra/docker-compose.yml
+infra/git/
+tofu/.terraform/
+tofu/.terraform.lock.hcl
+tofu/terraform.tfstate*
+tofu/zone_*.tf.json
+results/*.lock

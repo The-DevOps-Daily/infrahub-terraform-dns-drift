@@ -1,0 +1,1 @@
+{'fetch_s': 0.4042596620001859, 'apply_s': 1.4509445419998883, 'apply_summary': 'Apply complete! Resources: 2 added, 0 changed, 1 destroyed.'}

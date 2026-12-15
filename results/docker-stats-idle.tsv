@@ -1,0 +1,10 @@
+infrahub-task-worker-1	0.37%	439.3MiB / 15.62GiB
+infrahub-task-worker-2	0.50%	434.6MiB / 15.62GiB
+infrahub-infrahub-server-1	1.56%	1.819GiB / 15.62GiB
+infrahub-task-manager-1	7.03%	458.5MiB / 15.62GiB
+infrahub-task-manager-db-1	0.48%	354.7MiB / 15.62GiB
+infrahub-message-queue-1	0.34%	124.7MiB / 15.62GiB
+infrahub-cache-1	0.40%	6.391MiB / 15.62GiB
+infrahub-gitd-1	0.02%	12.52MiB / 15.62GiB
+infrahub-pdns-1	0.02%	51.2MiB / 15.62GiB
+infrahub-database-1	1.51%	2.514GiB / 15.62GiB

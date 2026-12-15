@@ -1,0 +1,125 @@
+---
+# A small estate: sites, servers, IP addresses, services and DNS zones/records.
+# A DNS A record points at an IP address object, so re-addressing a server
+# changes its DNS record without a second edit.
+version: "1.0"
+nodes:
+  - name: Site
+    namespace: Lab
+    human_friendly_id: ["name__value"]
+    display_label: "{{ name__value }}"
+    attributes:
+      - name: name
+        kind: Text
+        unique: true
+      - name: city
+        kind: Text
+        optional: true
+
+  - name: IPAddress
+    namespace: Lab
+    label: IP Address
+    human_friendly_id: ["address__value"]
+    display_label: "{{ address__value }}"
+    attributes:
+      - name: address
+        kind: IPHost
+        unique: true
+
+  - name: Server
+    namespace: Lab
+    human_friendly_id: ["name__value"]
+    display_label: "{{ name__value }}"
+    attributes:
+      - name: name
+        kind: Text
+        unique: true
+      - name: role
+        kind: Text
+    relationships:
+      - name: site
+        peer: LabSite
+        cardinality: one
+        optional: false
+        kind: Attribute
+      - name: primary_ip
+        peer: LabIPAddress
+        cardinality: one
+        optional: true
+        kind: Attribute
+
+  - name: Service
+    namespace: Lab
+    human_friendly_id: ["name__value"]
+    display_label: "{{ name__value }}"
+    attributes:
+      - name: name
+        kind: Text
+        unique: true
+      - name: port
+        kind: Number
+    relationships:
+      - name: servers
+        peer: LabServer
+        cardinality: many
+        optional: true
+        kind: Generic
+
+  - name: DnsZone
+    namespace: Lab
+    label: DNS Zone
+    human_friendly_id: ["name__value"]
+    display_label: "{{ name__value }}"
+    inherit_from:
+      - CoreArtifactTarget
+    attributes:
+      - name: name
+        kind: Text
+        unique: true
+      - name: default_ttl
+        kind: Number
+        default_value: 300
+    relationships:
+      - name: site
+        peer: LabSite
+        cardinality: one
+        optional: true
+        kind: Attribute
+      - name: records
+        peer: LabDnsRecord
+        identifier: zone__records
+        cardinality: many
+        optional: true
+        kind: Component
+
+  - name: DnsRecord
+    namespace: Lab
+    label: DNS Record
+    human_friendly_id: ["zone__name__value", "name__value", "type__value"]
+    display_label: "{{ name__value }} {{ type__value }}"
+    attributes:
+      - name: name
+        kind: Text
+        description: Label relative to the zone, for example fra-web-01
+      - name: type
+        kind: Text
+        default_value: A
+      - name: ttl
+        kind: Number
+        optional: true
+      - name: target
+        kind: Text
+        optional: true
+        description: CNAME target or TXT value; A records use the address relationship
+    relationships:
+      - name: zone
+        peer: LabDnsZone
+        identifier: zone__records
+        cardinality: one
+        optional: false
+        kind: Parent
+      - name: address
+        peer: LabIPAddress
+        cardinality: one
+        optional: true
+        kind: Attribute

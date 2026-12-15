@@ -1,0 +1,20 @@
+---
+queries:
+  - name: zone_records
+    file_path: queries/zone_records.gql
+
+python_transforms:
+  - name: zone_terraform
+    class_name: ZoneTerraform
+    file_path: transforms/zone_terraform.py
+    watch:
+      files: []
+
+artifact_definitions:
+  - name: zone_terraform
+    artifact_name: zone-terraform
+    parameters:
+      zone: name__value
+    content_type: application/json
+    targets: dns_zones
+    transformation: zone_terraform

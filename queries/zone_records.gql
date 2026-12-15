@@ -1,0 +1,21 @@
+query zone_records($zone: String!) {
+  LabDnsZone(name__value: $zone) {
+    edges {
+      node {
+        name { value }
+        default_ttl { value }
+        records {
+          edges {
+            node {
+              name { value }
+              type { value }
+              ttl { value }
+              target { value }
+              address { node { address { value } } }
+            }
+          }
+        }
+      }
+    }
+  }
+}

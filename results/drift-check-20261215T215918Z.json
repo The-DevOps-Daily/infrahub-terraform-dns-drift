@@ -1,0 +1,46 @@
+{
+  "changed": [
+    {
+      "name": "fra-web-03.fra.lab.test.",
+      "type": "A",
+      "want": [
+        300,
+        [
+          "10.1.0.12"
+        ]
+      ],
+      "live": [
+        300,
+        [
+          "192.0.2.66"
+        ]
+      ]
+    }
+  ],
+  "missing": [
+    {
+      "name": "ams-db-02.ams.lab.test.",
+      "type": "A",
+      "want": [
+        "10.2.0.39"
+      ]
+    }
+  ],
+  "extra": [
+    {
+      "name": "debug-tmp.fra.lab.test.",
+      "type": "A",
+      "live": [
+        "192.0.2.99"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "file": "zone_nyc_lab_test.tf.json",
+      "local_md5": "73c543610c7201ec87f95a39c9e6b952",
+      "artifact_md5": "38d14d45f8a3e19c1d934c92241601e5"
+    }
+  ],
+  "seconds": 0.625
+}

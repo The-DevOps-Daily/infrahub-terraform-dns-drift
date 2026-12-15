@@ -1,0 +1,20 @@
+# Added to the official Infrahub compose file (infra/docker-compose.yml, fetched by setup.sh).
+services:
+  # Serves the bare Git repo over plain HTTP so Infrahub can import
+  # .infrahub.yml, the query and the transform without a Git hosting account.
+  gitd:
+    image: python:3.12-alpine
+    command: ["python", "-m", "http.server", "8080", "--directory", "/srv/git"]
+    volumes:
+      - ./git:/srv/git:ro
+  # The throwaway DNS target. Bound to localhost only.
+  pdns:
+    image: powerdns/pdns-auth-50:5.0.11
+    environment:
+      PDNS_AUTH_API_KEY: ${PDNS_API_KEY}
+    volumes:
+      - ./pdns/lab.conf:/etc/powerdns/pdns.d/lab.conf:ro
+    ports:
+      - "127.0.0.1:5353:53/udp"
+      - "127.0.0.1:5353:53/tcp"
+      - "127.0.0.1:8081:8081"

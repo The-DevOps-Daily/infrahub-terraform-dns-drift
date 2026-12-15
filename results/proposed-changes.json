@@ -1,0 +1,2296 @@
+{
+ "CoreProposedChange": {
+  "edges": [
+   {
+    "node": {
+     "id": "18f18aca-5e53-26b8-365c-c510688ca6c6",
+     "name": {
+      "value": "Re-IP 1 servers (bench-000-n1-1797370313)"
+     },
+     "state": {
+      "value": "merged"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:32:29.985738Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:32:33.188930Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:32:44.917304Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:32:49.853211Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "id": "18f18adc-76ca-c06f-365f-c51c553b02f4",
+     "name": {
+      "value": "Re-IP 100 servers (bench-001-n100-1797370396)"
+     },
+     "state": {
+      "value": "merged"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:33:38.226993Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:33:38.352867Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:33:46.999281Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:33:47.107239Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Repository Validator: lab-dns",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:33:55.759993Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:34:03.337046Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Artifact Validator: zone_terraform",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "failure"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:34:03.918436Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:34:19.316107Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "id": "18f18b08-db16-e1e7-365f-c5140f47ce63",
+     "name": {
+      "value": "Re-IP 1 servers (bench-000-n1-1797370591)"
+     },
+     "state": {
+      "value": "merged"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:36:41.776928Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:36:41.905347Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:36:51.196390Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:36:52.383706Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Repository Validator: lab-dns",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:36:57.081606Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:37:01.140657Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Artifact Validator: zone_terraform",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:36:59.035413Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:37:07.022111Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "id": "18f18b18-77e9-5de9-365d-c51619e30e45",
+     "name": {
+      "value": "Re-IP 100 servers (bench-001-n100-1797370654)"
+     },
+     "state": {
+      "value": "merged"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:37:48.022488Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:37:48.252358Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:37:56.675735Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:37:56.857010Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Repository Validator: lab-dns",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:38:00.841298Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:38:04.209609Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Artifact Validator: zone_terraform",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:38:01.537513Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:38:10.568090Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "id": "18f18b28-6c09-d09c-365d-c5177ba357bb",
+     "name": {
+      "value": "Re-IP 10 servers (bench-000-n10-1797370727)"
+     },
+     "state": {
+      "value": "merged"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:39:04.099312Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:39:04.252751Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:39:13.438274Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:39:13.543321Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Artifact Validator: zone_terraform",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:39:14.592090Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:39:22.035015Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Repository Validator: lab-dns",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:39:15.877684Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:39:19.894096Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "id": "18f18b3a-96ef-c5d9-365b-c51895384eb4",
+     "name": {
+      "value": "Re-IP 1 servers (bench-001-n1-1797370802)"
+     },
+     "state": {
+      "value": "merged"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:40:20.769516Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:40:21.042967Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:40:29.032542Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:40:29.262268Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Repository Validator: lab-dns",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:40:34.050458Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:40:38.771460Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Artifact Validator: zone_terraform",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:40:36.825601Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:40:41.590929Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "id": "18f18b48-6820-edf1-365a-c51ab1740c10",
+     "name": {
+      "value": "Re-IP 10 servers (bench-002-n10-1797370866)"
+     },
+     "state": {
+      "value": "merged"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:41:12.553539Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:41:12.667344Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:41:19.751045Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:41:19.823600Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Repository Validator: lab-dns",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:41:24.324963Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:41:29.772281Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Artifact Validator: zone_terraform",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:41:24.694481Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:41:30.774593Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "id": "18f18b53-88af-d403-3651-c519c9274d30",
+     "name": {
+      "value": "Re-IP 100 servers (bench-003-n100-1797370910)"
+     },
+     "state": {
+      "value": "merged"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:42:03.886039Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:42:03.978928Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:42:12.448950Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:42:12.519721Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Repository Validator: lab-dns",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:42:16.347965Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:42:20.059377Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Artifact Validator: zone_terraform",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:42:16.630101Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:42:22.758823Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "id": "18f18b5f-8c2d-a768-365f-c513dfed51e3",
+     "name": {
+      "value": "Re-IP 1 servers (bench-004-n1-1797370966)"
+     },
+     "state": {
+      "value": "merged"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:42:50.402182Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:42:50.507202Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:42:57.087702Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:42:57.677840Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Repository Validator: lab-dns",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:42:59.523344Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:43:03.388335Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Artifact Validator: zone_terraform",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:42:59.837150Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:43:03.897112Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "id": "18f18b68-430d-bd82-3651-c5102b7ea46b",
+     "name": {
+      "value": "Re-IP 10 servers (bench-005-n10-1797371004)"
+     },
+     "state": {
+      "value": "merged"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:43:28.806681Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:43:28.919625Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Repository Validator: lab-dns",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:43:35.269155Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:43:39.279374Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:43:36.922780Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:43:37.002633Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Artifact Validator: zone_terraform",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:43:39.155316Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:43:45.420202Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "id": "18f18b74-ae5f-57b8-3658-c5115605a7aa",
+     "name": {
+      "value": "Re-IP 100 servers (bench-006-n100-1797371054)"
+     },
+     "state": {
+      "value": "merged"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:44:22.560770Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:44:22.714033Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:44:31.034953Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:44:31.254755Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Repository Validator: lab-dns",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:44:34.983947Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:44:37.669047Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Artifact Validator: zone_terraform",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:44:35.362019Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:44:41.096953Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "id": "18f18b81-0607-0c3b-3657-c5180d12fc67",
+     "name": {
+      "value": "Re-IP 1 servers (bench-007-n1-1797371109)"
+     },
+     "state": {
+      "value": "merged"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:45:14.752032Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:45:14.858570Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:45:23.471756Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:45:23.556769Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Artifact Validator: zone_terraform",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:45:26.168752Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:45:31.640171Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Repository Validator: lab-dns",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:45:27.450822Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:45:30.715964Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "id": "18f18b8c-a3bc-9855-365c-c51e7da3449f",
+     "name": {
+      "value": "Re-IP 10 servers (bench-008-n10-1797371157)"
+     },
+     "state": {
+      "value": "merged"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:46:04.899594Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:46:05.085291Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:46:14.020596Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:46:14.129144Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Repository Validator: lab-dns",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:46:19.198568Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:46:22.386914Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Artifact Validator: zone_terraform",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:46:19.419128Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:46:25.320740Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "id": "18f18b98-944b-e023-3654-c51fb6b292da",
+     "name": {
+      "value": "Re-IP 100 servers (bench-009-n100-1797371207)"
+     },
+     "state": {
+      "value": "merged"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:46:55.689443Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:46:55.801355Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:47:03.671360Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:47:03.760179Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Artifact Validator: zone_terraform",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:47:07.880346Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:47:13.233324Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Repository Validator: lab-dns",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:47:07.930156Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:47:11.954643Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "id": "18f18ba3-6b06-3463-3656-c51930e36f0b",
+     "name": {
+      "value": "Re-IP 1 servers (bench-010-n1-1797371258)"
+     },
+     "state": {
+      "value": "merged"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:47:42.009922Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:47:42.124568Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:47:49.159665Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:47:49.239610Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Artifact Validator: zone_terraform",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:47:50.297152Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:47:55.173099Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Repository Validator: lab-dns",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:47:51.159483Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:47:54.174544Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "id": "18f18bad-1343-49cf-3658-c516c0b5723b",
+     "name": {
+      "value": "Re-IP 10 servers (bench-011-n10-1797371298)"
+     },
+     "state": {
+      "value": "merged"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:48:26.345334Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:48:26.428574Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:48:33.761311Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:48:33.840499Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Repository Validator: lab-dns",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:48:38.537476Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:48:42.540510Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Artifact Validator: zone_terraform",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:48:38.909515Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:48:44.338936Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "id": "18f18bba-0979-c267-3657-c5132a6d93ef",
+     "name": {
+      "value": "Re-IP 100 servers (bench-012-n100-1797371350)"
+     },
+     "state": {
+      "value": "merged"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:49:20.190547Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:49:20.290367Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:49:27.729984Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:49:29.068078Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Repository Validator: lab-dns",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:49:32.212377Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:49:43.441113Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Artifact Validator: zone_terraform",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:49:36.204955Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:49:45.323619Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "id": "18f18bc9-10d0-9b3b-3654-c51f89b21662",
+     "name": {
+      "value": "Re-IP 1 servers (bench-013-n1-1797371418)"
+     },
+     "state": {
+      "value": "merged"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:50:27.678149Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:50:27.794009Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:50:36.324674Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:50:36.408887Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Repository Validator: lab-dns",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:50:38.500743Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:50:42.403795Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Artifact Validator: zone_terraform",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:50:40.976784Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:50:44.683097Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "id": "18f18bd4-da6c-c101-3655-c515eb00907c",
+     "name": {
+      "value": "Re-IP 10 servers (bench-014-n10-1797371469)"
+     },
+     "state": {
+      "value": "merged"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:51:16.746928Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:51:16.873254Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:51:24.018203Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:51:24.125910Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Repository Validator: lab-dns",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:51:27.860807Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:51:32.868778Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Artifact Validator: zone_terraform",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:51:28.221357Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:51:34.640836Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "id": "18f18be2-8171-d149-3657-c51464a15225",
+     "name": {
+      "value": "Re-IP 100 servers (bench-015-n100-1797371523)"
+     },
+     "state": {
+      "value": "merged"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:52:19.516819Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:52:19.772451Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:52:28.203768Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:52:28.392585Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Repository Validator: lab-dns",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:52:32.786458Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:52:35.534121Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Artifact Validator: zone_terraform",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:52:33.101449Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:52:39.659025Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "id": "18f18bf0-eb17-fc31-3657-c5187160bc27",
+     "name": {
+      "value": "Re-IP 1 servers (bench-016-n1-1797371590)"
+     },
+     "state": {
+      "value": "merged"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:53:19.755867Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:53:19.869751Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:53:27.216755Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:53:27.292279Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Repository Validator: lab-dns",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:53:32.312161Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:53:35.010210Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Artifact Validator: zone_terraform",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:53:32.751761Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:53:38.639533Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "id": "18f18bfd-d1ec-7f77-3655-c5134e4ebefa",
+     "name": {
+      "value": "Re-IP 10 servers (bench-017-n10-1797371644)"
+     },
+     "state": {
+      "value": "merged"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:54:11.109566Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:54:11.227304Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:54:19.274179Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:54:19.348771Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Artifact Validator: zone_terraform",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:54:22.412208Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:54:28.187666Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Repository Validator: lab-dns",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:54:23.483770Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:54:29.508303Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "id": "18f18c0b-4b61-6181-3655-c5135c06c3d5",
+     "name": {
+      "value": "Re-IP 100 servers (bench-018-n100-1797371695)"
+     },
+     "state": {
+      "value": "merged"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:55:10.290019Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:55:10.465824Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Artifact Validator: zone_terraform",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:55:17.816170Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:55:23.861149Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:55:18.571410Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:55:18.667814Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Repository Validator: lab-dns",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:55:21.709410Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:55:26.069957Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "id": "18f18c17-5d81-33bf-3652-c519949aa98a",
+     "name": {
+      "value": "Re-IP 1 servers (bench-019-n1-1797371754)"
+     },
+     "state": {
+      "value": "merged"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:56:02.525367Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:56:02.720870Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:56:11.292547Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:56:12.037185Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Repository Validator: lab-dns",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:56:17.377847Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:56:19.945348Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Artifact Validator: zone_terraform",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:56:18.943672Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:56:22.470074Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "id": "18f18c22-cd87-c8b9-3659-c519e6c4317c",
+     "name": {
+      "value": "Re-IP 10 servers (bench-020-n10-1797371804)"
+     },
+     "state": {
+      "value": "merged"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:56:49.309318Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:56:49.388500Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:56:56.239136Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:56:56.323044Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Artifact Validator: zone_terraform",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:56:58.902342Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:57:05.717959Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Repository Validator: lab-dns",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:57:01.629802Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:57:05.964788Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "id": "18f18c2d-b7e0-bd57-365e-c5104a7b161b",
+     "name": {
+      "value": "Re-IP 100 servers (bench-021-n100-1797371847)"
+     },
+     "state": {
+      "value": "merged"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:57:36.808640Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:57:36.929775Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:57:43.845797Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:57:43.933269Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Repository Validator: lab-dns",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:57:48.297205Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:57:51.807428Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Artifact Validator: zone_terraform",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T21:57:48.512739Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T21:57:55.858900Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "id": "18f18c52-5477-ce8e-365e-c512d9f8adb4",
+     "name": {
+      "value": "Move fra-web-01..03 to 10.101.0.0/24"
+     },
+     "state": {
+      "value": "canceled"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T22:00:13.038833Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T22:00:13.163506Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T22:00:20.855453Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T22:00:20.937961Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Repository Validator: lab-dns",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T22:00:25.982670Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T22:00:29.676676Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Artifact Validator: zone_terraform",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T22:00:26.285133Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T22:00:31.400914Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "id": "18f18c5e-7b56-6545-3658-c512e4ac9450",
+     "name": {
+      "value": "Re-address fra-web-01..03"
+     },
+     "state": {
+      "value": "open"
+     },
+     "validations": {
+      "edges": [
+       {
+        "node": {
+         "display_label": "Data Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T22:01:06.972193Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T22:01:07.124737Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Schema Integrity",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T22:01:15.124024Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T22:01:15.259593Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Repository Validator: lab-dns",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T22:01:20.098827Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T22:01:23.718136Z"
+         }
+        }
+       },
+       {
+        "node": {
+         "display_label": "Artifact Validator: zone_terraform",
+         "state": {
+          "value": "completed"
+         },
+         "conclusion": {
+          "value": "success"
+         },
+         "started_at": {
+          "value": "2026-12-15T22:01:20.342157Z"
+         },
+         "completed_at": {
+          "value": "2026-12-15T22:01:24.163379Z"
+         }
+        }
+       }
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,194 @@
+[
+ {
+  "node": {
+   "title": "Check artifact creation",
+   "state": "FAILED",
+   "workflow": "git-repository-check-artifact-create",
+   "branch": "bench-001-n100-1797370396",
+   "created_at": "2026-12-15T21:34:06.633097+00:00",
+   "logs": {
+    "edges": [
+     {
+      "node": {
+       "message": "Worker 'InfrahubWorkerAsync 4e37ced0-9eec-4f67-b2e3-e67a04b8c6dc' submitting flow run 'b79ec4fb-052c-4b86-b73d-1af35b270ef5'",
+       "severity": "info",
+       "timestamp": "2026-12-15T21:34:06.988762+00:00"
+      }
+     },
+     {
+      "node": {
+       "message": "Flow run 'cute-cobra' submitted to infrastructure",
+       "severity": "info",
+       "timestamp": "2026-12-15T21:34:08.509405+00:00"
+      }
+     },
+     {
+      "node": {
+       "message": "Beginning subflow run 'Check artifact creation' for flow 'git-repository-check-artifact-create'",
+       "severity": "info",
+       "timestamp": "2026-12-15T21:34:08.930690+00:00"
+      }
+     },
+     {
+      "node": {
+       "message": "Encountered exception during execution: BranchAlreadyMergedError(\"BRANCH_ALREADY_MERGED: Branch 'bench-001-n100-1797370396' has been merged and is read-only. No modifications are allowed.\")\nTraceback (most recent call last):\n  File \"/source/backend/infrahub/artifacts/tasks.py\", line 41, in create\n    result = await repo.render_artifact(artifact=artifact, artifact_created=artifact_created, message=model)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/source/backend/infrahub/git/integrator.py\", line 2610, in render_artifact\n    await artifact.save(request_context=message.context.to_request_context())\n  File \"/source/python_sdk/infrahub_sdk/node/node.py\", line 1477, in save\n    await self.update(timeout=timeout, request_context=request_context, priority=priority)\n  File \"/source/python_sdk/infrahub_sdk/node/node.py\", line 2065, in update\n    response = await self._client.execute_graphql(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<6 lines>...\n    )\n    ^\n  File \"/source/python_sdk/infrahub_sdk/client.py\", line 1662, in execute_graphql\n    raise graphql_error_from_response(errors=errors, query=query, variables=variables)\ninfrahub_sdk.exceptions.catalogue.BranchAlreadyMergedError: BRANCH_ALREADY_MERGED: Branch 'bench-001-n100-1797370396' has been merged and is read-only. No modifications are allowed.\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/.venv/lib/python3.14/site-packages/prefect/flow_engine.py\", line 2300, in run_context\n    yield self\n  File \"/.venv/lib/python3.14/site-packages/prefect/flow_engine.py\", line 2364, in run_flow_async\n    await engine.call_flow_fn()\n  File \"/.venv/lib/python3.14/site-packages/prefect/flow_engine.py\", line 2316, in call_flow_fn\n    result = await call_with_parameters(self.flow.fn, self.parameters)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/source/backend/infrahub/artifacts/tasks.py\", line 52, in create\n    await artifact.save()\n  File \"/source/python_sdk/infrahub_sdk/node/node.py\", line 1477, in save\n    await self.update(timeout=timeout, request_context=request_context, priority=priority)\n  File \"/source/python_sdk/infrahub_sdk/node/node.py\", line 2065, in update\n    response = await self._client.execute_graphql(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<6 lines>...\n    )\n    ^\n  File \"/source/python_sdk/infrahub_sdk/client.py\", line 1662, in execute_graphql\n    raise graphql_error_from_response(errors=errors, query=query, variables=variables)\ninfrahub_sdk.exceptions.catalogue.BranchAlreadyMergedError: BRANCH_ALREADY_MERGED: Branch 'bench-001-n100-1797370396' has been merged and is read-only. No modifications are allowed.",
+       "severity": "error",
+       "timestamp": "2026-12-15T21:34:17.669405+00:00"
+      }
+     },
+     {
+      "node": {
+       "message": "Finished in state Failed(\"Flow run encountered an exception: BranchAlreadyMergedError: BRANCH_ALREADY_MERGED: Branch 'bench-001-n100-1797370396' has been merged and is read-only. No modifications are allowed.\")",
+       "severity": "error",
+       "timestamp": "2026-12-15T21:34:18.071869+00:00"
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
+  "node": {
+   "title": "Check artifact creation",
+   "state": "FAILED",
+   "workflow": "git-repository-check-artifact-create",
+   "branch": "bench-001-n100-1797370396",
+   "created_at": "2026-12-15T21:34:06.622889+00:00",
+   "logs": {
+    "edges": [
+     {
+      "node": {
+       "message": "Worker 'InfrahubWorkerAsync 4e37ced0-9eec-4f67-b2e3-e67a04b8c6dc' submitting flow run '692895d6-4625-407b-90cd-a44bec47ae9c'",
+       "severity": "info",
+       "timestamp": "2026-12-15T21:34:06.987447+00:00"
+      }
+     },
+     {
+      "node": {
+       "message": "Flow run 'straight-trogon' submitted to infrastructure",
+       "severity": "info",
+       "timestamp": "2026-12-15T21:34:08.475837+00:00"
+      }
+     },
+     {
+      "node": {
+       "message": "Beginning subflow run 'Check artifact creation' for flow 'git-repository-check-artifact-create'",
+       "severity": "info",
+       "timestamp": "2026-12-15T21:34:08.875313+00:00"
+      }
+     },
+     {
+      "node": {
+       "message": "Encountered exception during execution: BranchAlreadyMergedError(\"BRANCH_ALREADY_MERGED: Branch 'bench-001-n100-1797370396' has been merged and is read-only. No modifications are allowed.\")\nTraceback (most recent call last):\n  File \"/source/backend/infrahub/artifacts/tasks.py\", line 41, in create\n    result = await repo.render_artifact(artifact=artifact, artifact_created=artifact_created, message=model)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/source/backend/infrahub/git/integrator.py\", line 2610, in render_artifact\n    await artifact.save(request_context=message.context.to_request_context())\n  File \"/source/python_sdk/infrahub_sdk/node/node.py\", line 1477, in save\n    await self.update(timeout=timeout, request_context=request_context, priority=priority)\n  File \"/source/python_sdk/infrahub_sdk/node/node.py\", line 2065, in update\n    response = await self._client.execute_graphql(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<6 lines>...\n    )\n    ^\n  File \"/source/python_sdk/infrahub_sdk/client.py\", line 1662, in execute_graphql\n    raise graphql_error_from_response(errors=errors, query=query, variables=variables)\ninfrahub_sdk.exceptions.catalogue.BranchAlreadyMergedError: BRANCH_ALREADY_MERGED: Branch 'bench-001-n100-1797370396' has been merged and is read-only. No modifications are allowed.\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/.venv/lib/python3.14/site-packages/prefect/flow_engine.py\", line 2300, in run_context\n    yield self\n  File \"/.venv/lib/python3.14/site-packages/prefect/flow_engine.py\", line 2364, in run_flow_async\n    await engine.call_flow_fn()\n  File \"/.venv/lib/python3.14/site-packages/prefect/flow_engine.py\", line 2316, in call_flow_fn\n    result = await call_with_parameters(self.flow.fn, self.parameters)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/source/backend/infrahub/artifacts/tasks.py\", line 52, in create\n    await artifact.save()\n  File \"/source/python_sdk/infrahub_sdk/node/node.py\", line 1477, in save\n    await self.update(timeout=timeout, request_context=request_context, priority=priority)\n  File \"/source/python_sdk/infrahub_sdk/node/node.py\", line 2065, in update\n    response = await self._client.execute_graphql(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<6 lines>...\n    )\n    ^\n  File \"/source/python_sdk/infrahub_sdk/client.py\", line 1662, in execute_graphql\n    raise graphql_error_from_response(errors=errors, query=query, variables=variables)\ninfrahub_sdk.exceptions.catalogue.BranchAlreadyMergedError: BRANCH_ALREADY_MERGED: Branch 'bench-001-n100-1797370396' has been merged and is read-only. No modifications are allowed.",
+       "severity": "error",
+       "timestamp": "2026-12-15T21:34:17.651447+00:00"
+      }
+     },
+     {
+      "node": {
+       "message": "Finished in state Failed(\"Flow run encountered an exception: BranchAlreadyMergedError: BRANCH_ALREADY_MERGED: Branch 'bench-001-n100-1797370396' has been merged and is read-only. No modifications are allowed.\")",
+       "severity": "error",
+       "timestamp": "2026-12-15T21:34:18.046331+00:00"
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
+  "node": {
+   "title": "Check artifact creation",
+   "state": "FAILED",
+   "workflow": "git-repository-check-artifact-create",
+   "branch": "bench-001-n100-1797370396",
+   "created_at": "2026-12-15T21:34:06.594952+00:00",
+   "logs": {
+    "edges": [
+     {
+      "node": {
+       "message": "Worker 'InfrahubWorkerAsync 4e37ced0-9eec-4f67-b2e3-e67a04b8c6dc' submitting flow run 'c5b8022f-ea1f-427f-ae41-21fdac97254d'",
+       "severity": "info",
+       "timestamp": "2026-12-15T21:34:06.991211+00:00"
+      }
+     },
+     {
+      "node": {
+       "message": "Flow run 'mature-bull' submitted to infrastructure",
+       "severity": "info",
+       "timestamp": "2026-12-15T21:34:08.518941+00:00"
+      }
+     },
+     {
+      "node": {
+       "message": "Beginning subflow run 'Check artifact creation' for flow 'git-repository-check-artifact-create'",
+       "severity": "info",
+       "timestamp": "2026-12-15T21:34:08.907757+00:00"
+      }
+     },
+     {
+      "node": {
+       "message": "Encountered exception during execution: BranchAlreadyMergedError(\"BRANCH_ALREADY_MERGED: Branch 'bench-001-n100-1797370396' has been merged and is read-only. No modifications are allowed.\")\nTraceback (most recent call last):\n  File \"/source/backend/infrahub/artifacts/tasks.py\", line 41, in create\n    result = await repo.render_artifact(artifact=artifact, artifact_created=artifact_created, message=model)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/source/backend/infrahub/git/integrator.py\", line 2610, in render_artifact\n    await artifact.save(request_context=message.context.to_request_context())\n  File \"/source/python_sdk/infrahub_sdk/node/node.py\", line 1477, in save\n    await self.update(timeout=timeout, request_context=request_context, priority=priority)\n  File \"/source/python_sdk/infrahub_sdk/node/node.py\", line 2065, in update\n    response = await self._client.execute_graphql(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<6 lines>...\n    )\n    ^\n  File \"/source/python_sdk/infrahub_sdk/client.py\", line 1662, in execute_graphql\n    raise graphql_error_from_response(errors=errors, query=query, variables=variables)\ninfrahub_sdk.exceptions.catalogue.BranchAlreadyMergedError: BRANCH_ALREADY_MERGED: Branch 'bench-001-n100-1797370396' has been merged and is read-only. No modifications are allowed.\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/.venv/lib/python3.14/site-packages/prefect/flow_engine.py\", line 2300, in run_context\n    yield self\n  File \"/.venv/lib/python3.14/site-packages/prefect/flow_engine.py\", line 2364, in run_flow_async\n    await engine.call_flow_fn()\n  File \"/.venv/lib/python3.14/site-packages/prefect/flow_engine.py\", line 2316, in call_flow_fn\n    result = await call_with_parameters(self.flow.fn, self.parameters)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/source/backend/infrahub/artifacts/tasks.py\", line 52, in create\n    await artifact.save()\n  File \"/source/python_sdk/infrahub_sdk/node/node.py\", line 1477, in save\n    await self.update(timeout=timeout, request_context=request_context, priority=priority)\n  File \"/source/python_sdk/infrahub_sdk/node/node.py\", line 2065, in update\n    response = await self._client.execute_graphql(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<6 lines>...\n    )\n    ^\n  File \"/source/python_sdk/infrahub_sdk/client.py\", line 1662, in execute_graphql\n    raise graphql_error_from_response(errors=errors, query=query, variables=variables)\ninfrahub_sdk.exceptions.catalogue.BranchAlreadyMergedError: BRANCH_ALREADY_MERGED: Branch 'bench-001-n100-1797370396' has been merged and is read-only. No modifications are allowed.",
+       "severity": "error",
+       "timestamp": "2026-12-15T21:34:17.693031+00:00"
+      }
+     },
+     {
+      "node": {
+       "message": "Finished in state Failed(\"Flow run encountered an exception: BranchAlreadyMergedError: BRANCH_ALREADY_MERGED: Branch 'bench-001-n100-1797370396' has been merged and is read-only. No modifications are allowed.\")",
+       "severity": "error",
+       "timestamp": "2026-12-15T21:34:18.069395+00:00"
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
+  "node": {
+   "title": "Validating generation of artifacts for zone_terraform",
+   "state": "FAILED",
+   "workflow": "artifacts-generation-validation",
+   "branch": "bench-000-n1-1797370313",
+   "created_at": "2026-12-15T21:32:44.546656+00:00",
+   "logs": {
+    "edges": [
+     {
+      "node": {
+       "message": "Worker 'InfrahubWorkerAsync 4e37ced0-9eec-4f67-b2e3-e67a04b8c6dc' submitting flow run 'a952cbe1-2cd8-49ae-8b19-86f490e42d35'",
+       "severity": "info",
+       "timestamp": "2026-12-15T21:32:45.519801+00:00"
+      }
+     },
+     {
+      "node": {
+       "message": "Flow run 'hopping-bloodhound' submitted to infrastructure",
+       "severity": "info",
+       "timestamp": "2026-12-15T21:32:45.982509+00:00"
+      }
+     },
+     {
+      "node": {
+       "message": "Beginning subflow run 'Validating generation of artifacts for zone_terraform' for flow 'artifacts-generation-validation'",
+       "severity": "info",
+       "timestamp": "2026-12-15T21:32:46.122790+00:00"
+      }
+     },
+     {
+      "node": {
+       "message": "Encountered exception during execution: MergeInProgressError('MERGE_IN_PROGRESS: A merge is currently in progress; writes are temporarily blocked. Please retry shortly.')\nTraceback (most recent call last):\n  File \"/.venv/lib/python3.14/site-packages/prefect/flow_engine.py\", line 2300, in run_context\n    yield self\n  File \"/.venv/lib/python3.14/site-packages/prefect/flow_engine.py\", line 2364, in run_flow_async\n    await engine.call_flow_fn()\n  File \"/.venv/lib/python3.14/site-packages/prefect/flow_engine.py\", line 2316, in call_flow_fn\n    result = await call_with_parameters(self.flow.fn, self.parameters)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/source/backend/infrahub/proposed_change/tasks.py\", line 815, in validate_artifacts_generation\n    validator = await start_validator(\n                ^^^^^^^^^^^^^^^^^^^^^^\n    ...<9 lines>...\n    )\n    ^\n  File \"/source/backend/infrahub/validators/tasks.py\", line 34, in start_validator\n    await validator.save()\n  File \"/source/python_sdk/infrahub_sdk/node/node.py\", line 1473, in save\n    await self.create(\n        allow_upsert=allow_upsert, timeout=timeout, request_context=request_context, priority=priority\n    )\n  File \"/source/python_sdk/infrahub_sdk/node/node.py\", line 1995, in create\n    response = await self._client.execute_graphql(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<6 lines>...\n    )\n    ^\n  File \"/source/python_sdk/infrahub_sdk/client.py\", line 1662, in execute_graphql\n    raise graphql_error_from_response(errors=errors, query=query, variables=variables)\ninfrahub_sdk.exceptions.catalogue.MergeInProgressError: MERGE_IN_PROGRESS: A merge is currently in progress; writes are temporarily blocked. Please retry shortly.",
+       "severity": "error",
+       "timestamp": "2026-12-15T21:32:50.722581+00:00"
+      }
+     },
+     {
+      "node": {
+       "message": "Finished in state Failed('Flow run encountered an exception: MergeInProgressError: MERGE_IN_PROGRESS: A merge is currently in progress; writes are temporarily blocked. Please retry shortly.')",
+       "severity": "error",
+       "timestamp": "2026-12-15T21:32:50.851195+00:00"
+      }
+     }
+    ]
+   }
+  }
+ }
+]

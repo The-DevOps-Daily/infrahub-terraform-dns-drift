@@ -1,0 +1,25 @@
+2026-12-15T21:19:05.850Z start
+2026-12-15T21:19:41.680Z apt packages installed
+2026-12-15T21:19:54.398Z tofu OpenTofu v1.13.11
+2026-12-15T21:20:29.873Z python venv ready
+2026-12-15T21:28:10.309Z infrahub api answering (compose up started after images pulled)
+cache Up 3 minutes (healthy)
+database Up 3 minutes (healthy)
+gitd Up 3 minutes
+infrahub-server Up 2 minutes (healthy)
+message-queue Up 3 minutes (healthy)
+pdns Up 3 minutes
+task-manager Up 3 minutes (healthy)
+task-manager-db Up 3 minutes (healthy)
+task-worker Up 2 minutes
+task-worker Up 2 minutes
+registry.opsmill.io/opsmill/infrahub:1.12.6 1.14GB
+powerdns/pdns-auth-50:5.0.11 418MB
+python:3.12-alpine 74.9MB
+postgres:18-alpine 449MB
+neo4j:2026.05.0-community 1.03GB
+redis:8.4.0 205MB
+rabbitmq:4.2.1-management 391MB
+infrahub-database-1 2026-12-15T21:24:22.606608606Z 2026-12-15T21:24:23.291738724Z
+infrahub-infrahub-server-1 2026-12-15T21:24:22.939548688Z 2026-12-15T21:25:25.997865463Z
+infrahub-task-worker-1 2026-12-15T21:24:23.05464418Z 2026-12-15T21:25:26.265911242Z

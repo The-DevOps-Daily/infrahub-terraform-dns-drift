@@ -1,0 +1,3 @@
+EXTRA    {"name": "debug-tmp.fra.lab.test.", "type": "A", "live": ["192.0.2.99"]}
+1 difference(s) across 3 zones in 0.681s
+exit=1

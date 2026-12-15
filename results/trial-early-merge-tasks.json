@@ -1,0 +1,903 @@
+{
+ "InfrahubTask": {
+  "edges": [
+   {
+    "node": {
+     "title": "Check artifact creation",
+     "state": "FAILED",
+     "workflow": "git-repository-check-artifact-create",
+     "created_at": "2026-12-15T21:34:06.633097+00:00",
+     "updated_at": "2026-12-15T21:34:17.762685+00:00",
+     "logs": {
+      "edges": [
+       {
+        "node": {
+         "message": "Worker 'InfrahubWorkerAsync 4e37ced0-9eec-4f67-b2e3-e67a04b8c6dc' submitting flow run 'b79ec4fb-052c-4b86-b73d-1af35b270ef5'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:34:06.988762+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Flow run 'cute-cobra' submitted to infrastructure",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:34:08.509405+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Beginning subflow run 'Check artifact creation' for flow 'git-repository-check-artifact-create'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:34:08.930690+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Encountered exception during execution: BranchAlreadyMergedError(\"BRANCH_ALREADY_MERGED: Branch 'bench-001-n100-1797370396' has been merged and is read-only. No modifications are allowed.\")\nTraceback (most recent call last):\n  File \"/source/backend/infrahub/artifacts/tasks.py\", line 41, in create\n    result = await repo.render_artifact(artifact=artifact, artifact_created=artifact_created, message=model)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/source/backend/infrahub/git/integrator.py\", line 2610, in render_artifact\n    await artifact.save(request_context=message.context.to_request_context())\n  File \"/source/python_sdk/infrahub_sdk/node/node.py\", line 1477, in save\n    await self.update(timeout=timeout, request_context=request_context, priority=priority)\n  File \"/source/python_sdk/infrahub_sdk/node/node.py\", line 2065, in update\n    response = await self._client.execute_graphql(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<6 lines>...\n    )\n    ^\n  File \"/source/python_sdk/infrahub_sdk/client.py\", line 1662, in execute_graphql\n    raise graphql_error_from_response(errors=errors, query=query, variables=variables)\ninfrahub_sdk.exceptions.catalogue.BranchAlreadyMergedError: BRANCH_ALREADY_MERGED: Branch 'bench-001-n100-1797370396' has been merged and is read-only. No modifications are allowed.\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/.venv/lib/python3.14/site-packages/prefect/flow_engine.py\", line 2300, in run_context\n    yield self\n  File \"/.venv/lib/python3.14/site-packages/prefect/flow_engine.py\", line 2364, in run_flow_async\n    await engine.call_flow_fn()\n  File \"/.venv/lib/python3.14/site-packages/prefect/flow_engine.py\", line 2316, in call_flow_fn\n    result = await call_with_parameters(self.flow.fn, self.parameters)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/source/backend/infrahub/artifacts/tasks.py\", line 52, in create\n    await artifact.save()\n  File \"/source/python_sdk/infrahub_sdk/node/node.py\", line 1477, in save\n    await self.update(timeout=timeout, request_context=request_context, priority=priority)\n  File \"/source/python_sdk/infrahub_sdk/node/node.py\", line 2065, in update\n    response = await self._client.execute_graphql(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<6 lines>...\n    )\n    ^\n  File \"/source/python_sdk/infrahub_sdk/client.py\", line 1662, in execute_graphql\n    raise graphql_error_from_response(errors=errors, query=query, variables=variables)\ninfrahub_sdk.exceptions.catalogue.BranchAlreadyMergedError: BRANCH_ALREADY_MERGED: Branch 'bench-001-n100-1797370396' has been merged and is read-only. No modifications are allowed.",
+         "severity": "error",
+         "timestamp": "2026-12-15T21:34:17.669405+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Finished in state Failed(\"Flow run encountered an exception: BranchAlreadyMergedError: BRANCH_ALREADY_MERGED: Branch 'bench-001-n100-1797370396' has been merged and is read-only. No modifications are allowed.\")",
+         "severity": "error",
+         "timestamp": "2026-12-15T21:34:18.071869+00:00"
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "title": "Check artifact creation",
+     "state": "FAILED",
+     "workflow": "git-repository-check-artifact-create",
+     "created_at": "2026-12-15T21:34:06.622889+00:00",
+     "updated_at": "2026-12-15T21:34:17.759899+00:00",
+     "logs": {
+      "edges": [
+       {
+        "node": {
+         "message": "Worker 'InfrahubWorkerAsync 4e37ced0-9eec-4f67-b2e3-e67a04b8c6dc' submitting flow run '692895d6-4625-407b-90cd-a44bec47ae9c'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:34:06.987447+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Flow run 'straight-trogon' submitted to infrastructure",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:34:08.475837+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Beginning subflow run 'Check artifact creation' for flow 'git-repository-check-artifact-create'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:34:08.875313+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Encountered exception during execution: BranchAlreadyMergedError(\"BRANCH_ALREADY_MERGED: Branch 'bench-001-n100-1797370396' has been merged and is read-only. No modifications are allowed.\")\nTraceback (most recent call last):\n  File \"/source/backend/infrahub/artifacts/tasks.py\", line 41, in create\n    result = await repo.render_artifact(artifact=artifact, artifact_created=artifact_created, message=model)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/source/backend/infrahub/git/integrator.py\", line 2610, in render_artifact\n    await artifact.save(request_context=message.context.to_request_context())\n  File \"/source/python_sdk/infrahub_sdk/node/node.py\", line 1477, in save\n    await self.update(timeout=timeout, request_context=request_context, priority=priority)\n  File \"/source/python_sdk/infrahub_sdk/node/node.py\", line 2065, in update\n    response = await self._client.execute_graphql(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<6 lines>...\n    )\n    ^\n  File \"/source/python_sdk/infrahub_sdk/client.py\", line 1662, in execute_graphql\n    raise graphql_error_from_response(errors=errors, query=query, variables=variables)\ninfrahub_sdk.exceptions.catalogue.BranchAlreadyMergedError: BRANCH_ALREADY_MERGED: Branch 'bench-001-n100-1797370396' has been merged and is read-only. No modifications are allowed.\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/.venv/lib/python3.14/site-packages/prefect/flow_engine.py\", line 2300, in run_context\n    yield self\n  File \"/.venv/lib/python3.14/site-packages/prefect/flow_engine.py\", line 2364, in run_flow_async\n    await engine.call_flow_fn()\n  File \"/.venv/lib/python3.14/site-packages/prefect/flow_engine.py\", line 2316, in call_flow_fn\n    result = await call_with_parameters(self.flow.fn, self.parameters)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/source/backend/infrahub/artifacts/tasks.py\", line 52, in create\n    await artifact.save()\n  File \"/source/python_sdk/infrahub_sdk/node/node.py\", line 1477, in save\n    await self.update(timeout=timeout, request_context=request_context, priority=priority)\n  File \"/source/python_sdk/infrahub_sdk/node/node.py\", line 2065, in update\n    response = await self._client.execute_graphql(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<6 lines>...\n    )\n    ^\n  File \"/source/python_sdk/infrahub_sdk/client.py\", line 1662, in execute_graphql\n    raise graphql_error_from_response(errors=errors, query=query, variables=variables)\ninfrahub_sdk.exceptions.catalogue.BranchAlreadyMergedError: BRANCH_ALREADY_MERGED: Branch 'bench-001-n100-1797370396' has been merged and is read-only. No modifications are allowed.",
+         "severity": "error",
+         "timestamp": "2026-12-15T21:34:17.651447+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Finished in state Failed(\"Flow run encountered an exception: BranchAlreadyMergedError: BRANCH_ALREADY_MERGED: Branch 'bench-001-n100-1797370396' has been merged and is read-only. No modifications are allowed.\")",
+         "severity": "error",
+         "timestamp": "2026-12-15T21:34:18.046331+00:00"
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "title": "Check artifact creation",
+     "state": "FAILED",
+     "workflow": "git-repository-check-artifact-create",
+     "created_at": "2026-12-15T21:34:06.594952+00:00",
+     "updated_at": "2026-12-15T21:34:17.762116+00:00",
+     "logs": {
+      "edges": [
+       {
+        "node": {
+         "message": "Worker 'InfrahubWorkerAsync 4e37ced0-9eec-4f67-b2e3-e67a04b8c6dc' submitting flow run 'c5b8022f-ea1f-427f-ae41-21fdac97254d'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:34:06.991211+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Flow run 'mature-bull' submitted to infrastructure",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:34:08.518941+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Beginning subflow run 'Check artifact creation' for flow 'git-repository-check-artifact-create'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:34:08.907757+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Encountered exception during execution: BranchAlreadyMergedError(\"BRANCH_ALREADY_MERGED: Branch 'bench-001-n100-1797370396' has been merged and is read-only. No modifications are allowed.\")\nTraceback (most recent call last):\n  File \"/source/backend/infrahub/artifacts/tasks.py\", line 41, in create\n    result = await repo.render_artifact(artifact=artifact, artifact_created=artifact_created, message=model)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/source/backend/infrahub/git/integrator.py\", line 2610, in render_artifact\n    await artifact.save(request_context=message.context.to_request_context())\n  File \"/source/python_sdk/infrahub_sdk/node/node.py\", line 1477, in save\n    await self.update(timeout=timeout, request_context=request_context, priority=priority)\n  File \"/source/python_sdk/infrahub_sdk/node/node.py\", line 2065, in update\n    response = await self._client.execute_graphql(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<6 lines>...\n    )\n    ^\n  File \"/source/python_sdk/infrahub_sdk/client.py\", line 1662, in execute_graphql\n    raise graphql_error_from_response(errors=errors, query=query, variables=variables)\ninfrahub_sdk.exceptions.catalogue.BranchAlreadyMergedError: BRANCH_ALREADY_MERGED: Branch 'bench-001-n100-1797370396' has been merged and is read-only. No modifications are allowed.\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/.venv/lib/python3.14/site-packages/prefect/flow_engine.py\", line 2300, in run_context\n    yield self\n  File \"/.venv/lib/python3.14/site-packages/prefect/flow_engine.py\", line 2364, in run_flow_async\n    await engine.call_flow_fn()\n  File \"/.venv/lib/python3.14/site-packages/prefect/flow_engine.py\", line 2316, in call_flow_fn\n    result = await call_with_parameters(self.flow.fn, self.parameters)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/source/backend/infrahub/artifacts/tasks.py\", line 52, in create\n    await artifact.save()\n  File \"/source/python_sdk/infrahub_sdk/node/node.py\", line 1477, in save\n    await self.update(timeout=timeout, request_context=request_context, priority=priority)\n  File \"/source/python_sdk/infrahub_sdk/node/node.py\", line 2065, in update\n    response = await self._client.execute_graphql(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<6 lines>...\n    )\n    ^\n  File \"/source/python_sdk/infrahub_sdk/client.py\", line 1662, in execute_graphql\n    raise graphql_error_from_response(errors=errors, query=query, variables=variables)\ninfrahub_sdk.exceptions.catalogue.BranchAlreadyMergedError: BRANCH_ALREADY_MERGED: Branch 'bench-001-n100-1797370396' has been merged and is read-only. No modifications are allowed.",
+         "severity": "error",
+         "timestamp": "2026-12-15T21:34:17.693031+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Finished in state Failed(\"Flow run encountered an exception: BranchAlreadyMergedError: BRANCH_ALREADY_MERGED: Branch 'bench-001-n100-1797370396' has been merged and is read-only. No modifications are allowed.\")",
+         "severity": "error",
+         "timestamp": "2026-12-15T21:34:18.069395+00:00"
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "title": "Check the import status of lab-dns on bench-001-n100-1797370396",
+     "state": "COMPLETED",
+     "workflow": "git-repository-check-import-status",
+     "created_at": "2026-12-15T21:33:56.777101+00:00",
+     "updated_at": "2026-12-15T21:34:02.829109+00:00",
+     "logs": {
+      "edges": [
+       {
+        "node": {
+         "message": "Worker 'InfrahubWorkerAsync 12239a73-1c5f-4b29-8328-6b9923d55013' submitting flow run 'd6a181e8-0c79-45dc-a783-d5a8325c7a69'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:57.538531+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Flow run 'mega-chowchow' submitted to infrastructure",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:57.980672+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Beginning subflow run 'Check the import status of lab-dns on bench-001-n100-1797370396' for flow 'git-repository-check-import-status'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:58.126773+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "No import error reported for lab-dns on bench-001-n100-1797370396",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:59.980545+00:00"
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "title": "Run additional tasks after merging bench-001-n100-1797370396 in main",
+     "state": "COMPLETED",
+     "workflow": "branch-merge-post-process",
+     "created_at": "2026-12-15T21:33:53.089874+00:00",
+     "updated_at": "2026-12-15T21:33:58.303036+00:00",
+     "logs": {
+      "edges": [
+       {
+        "node": {
+         "message": "Worker 'InfrahubWorkerAsync 12239a73-1c5f-4b29-8328-6b9923d55013' submitting flow run 'a1b7c5be-17e5-4a6d-8d77-ba9ca11dfb22'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:53.626596+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Flow run 'elastic-tortoise' submitted to infrastructure",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:55.057629+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Beginning subflow run 'Run additional tasks after merging bench-001-n100-1797370396 in main' for flow 'branch-merge-post-process'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:55.200382+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Running additional tasks after merging bench-001-n100-1797370396 within main",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:55.244281+00:00"
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "title": "Cancel all proposed change associated with branch bench-001-n100-1797370396",
+     "state": "COMPLETED",
+     "workflow": "proposed-changes-cancel-branch",
+     "created_at": "2026-12-15T21:33:52.846865+00:00",
+     "updated_at": "2026-12-15T21:33:56.887444+00:00",
+     "logs": {
+      "edges": [
+       {
+        "node": {
+         "message": "Worker 'InfrahubWorkerAsync 4e37ced0-9eec-4f67-b2e3-e67a04b8c6dc' submitting flow run '65f675b6-4388-4dbd-b1de-9f31cdeb0f71'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:53.037813+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Flow run 'wisteria-lion' submitted to infrastructure",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:54.670889+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Beginning subflow run 'Cancel all proposed change associated with branch bench-001-n100-1797370396' for flow 'proposed-changes-cancel-branch'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:55.074972+00:00"
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "title": "Merge bench-001-n100-1797370396 > main in git repository",
+     "state": "COMPLETED",
+     "workflow": "git-repository-merge",
+     "created_at": "2026-12-15T21:33:52.642510+00:00",
+     "updated_at": "2026-12-15T21:33:55.317889+00:00",
+     "logs": {
+      "edges": [
+       {
+        "node": {
+         "message": "Worker 'InfrahubWorkerAsync 4e37ced0-9eec-4f67-b2e3-e67a04b8c6dc' submitting flow run '1b4b28de-ff8e-4af0-bce3-eff98338988b'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:53.036614+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Flow run 'agile-python' submitted to infrastructure",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:54.666345+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Beginning subflow run 'Merge bench-001-n100-1797370396 > main in git repository' for flow 'git-repository-merge'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:55.062270+00:00"
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "title": "Evaluating user-defined checks on repository lab-dns",
+     "state": "COMPLETED",
+     "workflow": "git-repository-trigger-user-checks",
+     "created_at": "2026-12-15T21:33:48.519503+00:00",
+     "updated_at": "2026-12-15T21:33:52.712640+00:00",
+     "logs": {
+      "edges": [
+       {
+        "node": {
+         "message": "Worker 'InfrahubWorkerAsync 4e37ced0-9eec-4f67-b2e3-e67a04b8c6dc' submitting flow run '2150cffc-3541-4837-ac91-ff4a006e26c9'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:50.440017+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Flow run 'acoustic-seagull' submitted to infrastructure",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:51.952092+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Beginning subflow run 'Evaluating user-defined checks on repository lab-dns' for flow 'git-repository-trigger-user-checks'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:52.336622+00:00"
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "title": "Validating generation of artifacts for zone_terraform",
+     "state": "COMPLETED",
+     "workflow": "artifacts-generation-validation",
+     "created_at": "2026-12-15T21:33:47.696593+00:00",
+     "updated_at": "2026-12-15T21:34:19.525986+00:00",
+     "logs": {
+      "edges": [
+       {
+        "node": {
+         "message": "Worker 'InfrahubWorkerAsync 4e37ced0-9eec-4f67-b2e3-e67a04b8c6dc' submitting flow run '5e940eda-ec6b-4893-bf4e-a60996d13949'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:48.574977+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Flow run 'uptight-ringtail' submitted to infrastructure",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:49.778032+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Beginning subflow run 'Validating generation of artifacts for zone_terraform' for flow 'artifacts-generation-validation'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:50.044690+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Trigger Artifact processing for ams.lab.test",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:34:03.914335+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Trigger Artifact processing for nyc.lab.test",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:34:03.915667+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Trigger Artifact processing for fra.lab.test",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:34:03.917262+00:00"
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "title": "Running repository checks for repository 18f18aae-1a01-018f-365d-c5138b2bc23e",
+     "state": "COMPLETED",
+     "workflow": "git-repository-trigger-internal-checks",
+     "created_at": "2026-12-15T21:33:47.554882+00:00",
+     "updated_at": "2026-12-15T21:34:09.461800+00:00",
+     "logs": {
+      "edges": [
+       {
+        "node": {
+         "message": "Worker 'InfrahubWorkerAsync 4e37ced0-9eec-4f67-b2e3-e67a04b8c6dc' submitting flow run '210e4137-013c-473a-9cc8-8cb22fbb7a8e'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:48.573575+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Flow run 'deft-snake' submitted to infrastructure",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:49.749048+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Beginning subflow run 'Running repository checks for repository 18f18aae-1a01-018f-365d-c5138b2bc23e' for flow 'git-repository-trigger-internal-checks'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:49.991365+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Adding check for import status",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:54.653829+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Checks in execution 18f18ae3-2f52-f1dd-35a7-c5180366b0b6",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:55.755702+00:00"
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "title": "Validate schema migrations",
+     "state": "COMPLETED",
+     "workflow": "schema_validate_migrations",
+     "created_at": "2026-12-15T21:33:49.208203+00:00",
+     "updated_at": "2026-12-15T21:33:50.285480+00:00",
+     "logs": {
+      "edges": [
+       {
+        "node": {
+         "message": "Beginning subflow run 'Validate schema migrations' for flow 'schema_validate_migrations'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:50.030609+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "4 constraint(s) to validate",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:50.072413+00:00"
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "title": "Process user defined checks",
+     "state": "COMPLETED",
+     "workflow": "proposed-changed-repository-checks",
+     "created_at": "2026-12-15T21:33:45.159580+00:00",
+     "updated_at": "2026-12-15T21:33:48.715703+00:00",
+     "logs": {
+      "edges": [
+       {
+        "node": {
+         "message": "Worker 'InfrahubWorkerAsync 4e37ced0-9eec-4f67-b2e3-e67a04b8c6dc' submitting flow run 'c6d09904-2f8c-4cd7-90fe-7f77f5410af9'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:46.032601+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Flow run 'purple-bear' submitted to infrastructure",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:46.915956+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Beginning subflow run 'Process user defined checks' for flow 'proposed-changed-repository-checks'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:47.253464+00:00"
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "title": "Trigger artifacts refresh",
+     "state": "COMPLETED",
+     "workflow": "proposed-changed-refresh-artifacts",
+     "created_at": "2026-12-15T21:33:44.326394+00:00",
+     "updated_at": "2026-12-15T21:33:48.397128+00:00",
+     "logs": {
+      "edges": [
+       {
+        "node": {
+         "message": "Worker 'InfrahubWorkerAsync 4e37ced0-9eec-4f67-b2e3-e67a04b8c6dc' submitting flow run '4d491fdb-da45-433c-b084-e9873256eefb'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:46.030830+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Flow run 'vigilant-snail' submitted to infrastructure",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:46.832442+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Beginning subflow run 'Trigger artifacts refresh' for flow 'proposed-changed-refresh-artifacts'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:47.154488+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Trigger processing of zone_terraform",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:47.402250+00:00"
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "title": "Merge branch bench-001-n100-1797370396 into main",
+     "state": "COMPLETED",
+     "workflow": "branch-merge",
+     "created_at": "2026-12-15T21:33:46.001029+00:00",
+     "updated_at": "2026-12-15T21:33:54.192916+00:00",
+     "logs": {
+      "edges": [
+       {
+        "node": {
+         "message": "Beginning subflow run 'Merge branch bench-001-n100-1797370396 into main' for flow 'branch-merge'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:46.626611+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Acquiring global merge lock",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:46.683350+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Global merge lock acquired",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:46.688466+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Acquiring global graph lock for merge",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:46.748165+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Global graph lock acquired for merge",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:46.754375+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Updating diff for merge",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:46.800844+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Received request to update branch diff for main - bench-001-n100-1797370396",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:46.802162+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Acquired lock to run branch diff update for main - bench-001-n100-1797370396",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:46.814126+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Ordered diffs for aggregation: ['EnrichedDiffsMetadata(branch_uuid=7b434c58-9ab4-45f0-83c5-12ed5fbb596e,base_uuid=bb5b3f36-1c00-4e0a-8912-cbf12942194f,branch_name=bench-001-n100-1797370396,base_name=main,from_time=Timestamp: 2026-12-15T21:33:18.279079Z,to_time=Timestamp: 2026-12-15T21:33:43.668670Z)']",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:47.520978+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Checking number of changes on branches for EnrichedDiffRequest(base_branch_name=main, diff_branch_name=bench-001-n100-1797370396, from_time=2026-12-15T21:33:18.279079Z, to_time=2026-12-15T21:33:46.804544Z, tracking_id=branch.bench-001-n100-1797370396), num_node_field_specifiers=0, from_time=Timestamp: 2026-12-15T21:33:43.668670Z, to_time=Timestamp: 2026-12-15T21:33:46.804544Z",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:47.522336+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Number of changes: {'main': 0, 'bench-001-n100-1797370396': 0}",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:47.533976+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Branch diff update complete for main - bench-001-n100-1797370396",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:47.837872+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Diff updated for merge",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:47.841390+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Acquiring diff lock for merge",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:47.842343+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Diff lock acquired for merge",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:47.844444+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Loading enriched diff",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:51.638016+00:00"
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "title": "Validate schema migrations",
+     "state": "COMPLETED",
+     "workflow": "schema_validate_migrations",
+     "created_at": "2026-12-15T21:33:44.183090+00:00",
+     "updated_at": "2026-12-15T21:33:46.360546+00:00",
+     "logs": {
+      "edges": [
+       {
+        "node": {
+         "message": "Beginning subflow run 'Validate schema migrations' for flow 'schema_validate_migrations'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:45.334659+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "4 constraint(s) to validate",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:45.391566+00:00"
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "title": "Run unit tests in repositories",
+     "state": "COMPLETED",
+     "workflow": "proposed-changed-user-tests",
+     "created_at": "2026-12-15T21:33:39.889225+00:00",
+     "updated_at": "2026-12-15T21:33:42.477423+00:00",
+     "logs": {
+      "edges": [
+       {
+        "node": {
+         "message": "Worker 'InfrahubWorkerAsync 12239a73-1c5f-4b29-8328-6b9923d55013' submitting flow run 'a9549a47-4916-4161-a8b4-4c256be7e28e'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:41.873619+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Flow run 'pygmy-rabbit' submitted to infrastructure",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:42.231368+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Beginning subflow run 'Run unit tests in repositories' for flow 'proposed-changed-user-tests'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:42.327404+00:00"
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "title": "Triggers data integrity check",
+     "state": "COMPLETED",
+     "workflow": "proposed-changed-data-integrity",
+     "created_at": "2026-12-15T21:33:39.448345+00:00",
+     "updated_at": "2026-12-15T21:33:45.240853+00:00",
+     "logs": {
+      "edges": [
+       {
+        "node": {
+         "message": "Worker 'InfrahubWorkerAsync 4e37ced0-9eec-4f67-b2e3-e67a04b8c6dc' submitting flow run 'f112e382-a1fe-4d24-8b66-c9706ee1cdfa'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:39.840729+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Flow run 'jovial-echidna' submitted to infrastructure",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:40.957820+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Beginning subflow run 'Triggers data integrity check' for flow 'proposed-changed-data-integrity'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:41.201964+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Received request to update branch diff for main - bench-001-n100-1797370396",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:43.624154+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Acquired lock to run branch diff update for main - bench-001-n100-1797370396",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:43.688592+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Ordered diffs for aggregation: ['EnrichedDiffsMetadata(branch_uuid=7b434c58-9ab4-45f0-83c5-12ed5fbb596e,base_uuid=bb5b3f36-1c00-4e0a-8912-cbf12942194f,branch_name=bench-001-n100-1797370396,base_name=main,from_time=Timestamp: 2026-12-15T21:33:18.279079Z,to_time=Timestamp: 2026-12-15T21:33:27.630649Z)']",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:44.969636+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Checking number of changes on branches for EnrichedDiffRequest(base_branch_name=main, diff_branch_name=bench-001-n100-1797370396, from_time=2026-12-15T21:33:18.279079Z, to_time=2026-12-15T21:33:43.668670Z, tracking_id=branch.bench-001-n100-1797370396), num_node_field_specifiers=0, from_time=Timestamp: 2026-12-15T21:33:27.630649Z, to_time=Timestamp: 2026-12-15T21:33:43.668670Z",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:44.970565+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Number of changes: {'main': 0, 'bench-001-n100-1797370396': 0}",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:44.984223+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Branch diff update complete for main - bench-001-n100-1797370396",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:45.178554+00:00"
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "title": "Run generators",
+     "state": "COMPLETED",
+     "workflow": "proposed-changed-run-generator",
+     "created_at": "2026-12-15T21:33:39.290468+00:00",
+     "updated_at": "2026-12-15T21:33:45.380625+00:00",
+     "logs": {
+      "edges": [
+       {
+        "node": {
+         "message": "Worker 'InfrahubWorkerAsync 4e37ced0-9eec-4f67-b2e3-e67a04b8c6dc' submitting flow run '326fea09-f945-4753-8806-cbea67e23671'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:39.838814+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Flow run 'fanatic-tuna' submitted to infrastructure",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:40.989513+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Beginning subflow run 'Run generators' for flow 'proposed-changed-run-generator'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:41.208891+00:00"
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "title": "Process schema integrity",
+     "state": "COMPLETED",
+     "workflow": "proposed-changed-schema-integrity",
+     "created_at": "2026-12-15T21:33:39.627279+00:00",
+     "updated_at": "2026-12-15T21:33:47.250520+00:00",
+     "logs": {
+      "edges": [
+       {
+        "node": {
+         "message": "Worker 'InfrahubWorkerAsync 4e37ced0-9eec-4f67-b2e3-e67a04b8c6dc' submitting flow run 'b151220a-1d07-4200-bbac-67988474f64f'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:39.842373+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Flow run 'invaluable-muskox' submitted to infrastructure",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:40.993659+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Beginning subflow run 'Process schema integrity' for flow 'proposed-changed-schema-integrity'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:41.196688+00:00"
+        }
+       }
+      ]
+     }
+    }
+   },
+   {
+    "node": {
+     "title": "Create branch bench-001-n100-1797370396",
+     "state": "COMPLETED",
+     "workflow": "create-branch",
+     "created_at": "2026-12-15T21:33:17.032506+00:00",
+     "updated_at": "2026-12-15T21:33:18.660987+00:00",
+     "logs": {
+      "edges": [
+       {
+        "node": {
+         "message": "Worker 'InfrahubWorkerAsync 4e37ced0-9eec-4f67-b2e3-e67a04b8c6dc' submitting flow run 'edb29e53-81ef-47c7-9a22-4551a54962d9'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:17.886363+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Flow run 'modest-axolotl' submitted to infrastructure",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:18.162374+00:00"
+        }
+       },
+       {
+        "node": {
+         "message": "Beginning flow run 'Create branch bench-001-n100-1797370396' for flow 'create-branch'",
+         "severity": "info",
+         "timestamp": "2026-12-15T21:33:18.237104+00:00"
+        }
+       }
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

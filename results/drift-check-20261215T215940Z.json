@@ -1,0 +1,15 @@
+{
+  "changed": [],
+  "missing": [],
+  "extra": [
+    {
+      "name": "debug-tmp.fra.lab.test.",
+      "type": "A",
+      "live": [
+        "192.0.2.99"
+      ]
+    }
+  ],
+  "files": [],
+  "seconds": 0.681
+}

@@ -1,0 +1,23 @@
+stamp {'code': 'a22ad9a0b9f1d299', 'infrahub': '1.12.6', 'tofu': 'OpenTofu v1.13.11'}, merge via CoreProposedChangeMerge, 22 runs
+run 0 n=10 warmup: propose 4.9s checks 30.9s merge 6.9s regen 20.0s deploy 2.5s total 65.3s
+run 1 n=1: propose 8.0s checks 32.8s merge 6.7s regen 8.2s deploy 2.5s total 58.2s
+run 2 n=10: propose 3.5s checks 22.0s merge 4.6s regen 6.5s deploy 2.2s total 38.8s
+run 3 n=100: propose 7.0s checks 26.2s merge 8.0s regen 5.4s deploy 3.5s total 50.1s
+run 4 n=1: propose 2.0s checks 16.3s merge 5.7s regen 5.2s deploy 1.9s total 31.0s
+run 5 n=10: propose 2.3s checks 20.1s merge 9.5s regen 9.6s deploy 2.7s total 44.2s
+run 6 n=100: propose 5.7s checks 22.4s merge 8.2s regen 7.1s deploy 5.4s total 48.9s
+run 7 n=1: propose 3.3s checks 20.0s merge 7.9s regen 7.9s deploy 2.5s total 41.5s
+run 8 n=10: propose 5.4s checks 23.3s merge 6.7s regen 6.6s deploy 2.4s total 44.4s
+run 9 n=100: propose 6.1s checks 20.3s merge 7.1s regen 7.7s deploy 3.5s total 44.8s
+run 10 n=1: propose 2.1s checks 15.9s merge 6.7s regen 7.1s deploy 2.3s total 34.1s
+run 11 n=10: propose 3.5s checks 24.1s merge 6.9s regen 8.4s deploy 2.3s total 45.2s
+run 12 n=100: propose 6.8s checks 28.6s merge 9.3s regen 10.8s deploy 3.5s total 58.9s
+run 13 n=1: propose 3.3s checks 23.2s merge 8.2s regen 7.1s deploy 3.0s total 44.9s
+run 14 n=10: propose 3.5s checks 23.1s merge 6.9s regen 10.6s deploy 4.4s total 48.4s
+run 15 n=100: propose 7.6s checks 29.4s merge 9.6s regen 9.1s deploy 4.6s total 60.3s
+run 16 n=1: propose 3.1s checks 26.8s merge 6.8s regen 7.6s deploy 4.4s total 48.7s
+run 17 n=10: propose 3.8s checks 22.6s merge 6.8s regen 8.5s deploy 2.6s total 44.2s
+run 18 n=100: propose 11.7s checks 20.6s merge 8.4s regen 8.8s deploy 4.3s total 53.7s
+run 19 n=1: propose 3.6s checks 25.1s merge 5.6s regen 5.4s deploy 2.2s total 41.7s
+run 20 n=10: propose 3.5s checks 19.4s merge 6.6s regen 5.6s deploy 3.0s total 38.2s
+run 21 n=100: propose 6.5s checks 22.8s merge 6.8s regen 7.0s deploy 3.3s total 46.5s
